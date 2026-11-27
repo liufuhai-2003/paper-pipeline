@@ -1,0 +1,4 @@
+interface:
+  display_name: "Paper Pipeline"
+  short_description: "从文献检索到可提交论文的全流程（含引用校验、排版检查、降AI、文件整理）"
+  default_prompt: "用 $paper-pipeline 帮我从选题、找文献一直做到可提交的论文，并把所有文件分类整理好。"
